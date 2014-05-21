@@ -13,3 +13,7 @@ Follow the steps below to get project up and running on the emulator or device a
 We are using ButterKnife Library for View Injection, this requires Support for Annotations enabled on Android Studio, Here is how you do it.
 * Open Android Studio's preference and navigate to _Compiler_ → _Annotation Processors_. Check "Enable annotation processing".
 ![Android Studio Annotation Processing](http://jakewharton.github.io/butterknife/static/ide-idea1.png)
+
+Once this is done you can compile and run the code on your emulator or device.
+
+I prefer [Genymotion](http://www.genymotion.com/) - Android Emulator it is faster than the emulator Shipped with ADT Bundle.
