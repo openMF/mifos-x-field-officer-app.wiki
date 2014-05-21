@@ -1,7 +1,7 @@
 Assuming you have correctly setup 
-1. Git
-2. Gradle
-3. Android Studio
+* Git
+* Gradle
+* Android Studio
 
 Follow the steps below to get project up and running on the emulator or device and start developing on top of it:
 * Open **Android Studio**
