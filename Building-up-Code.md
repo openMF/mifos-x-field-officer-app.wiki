@@ -1,0 +1,15 @@
+Assuming you have correctly setup 
+1. Git
+2. Gradle
+3. Android Studio
+
+Follow the steps below to get project up and running on the emulator or device and start developing on top of it:
+* Open **Android Studio**
+* Click on **File** -> **Open**
+* Browse to the directory where you cloned openMF/android-client repo
+* Choose the android-client folder and click ok
+
+### Enable Support for Annotations
+We are using ButterKnife Library for View Injection, this requires Support for Annotations enabled on Android Studio, Here is how you do it.
+* Open Android Studio's preference and navigate to _Compiler_ → _Annotation Processors_. Check "Enable annotation processing".
+![Android Studio Annotation Processing](http://jakewharton.github.io/butterknife/static/ide-idea1.png)
