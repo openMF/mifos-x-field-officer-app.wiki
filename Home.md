@@ -5,7 +5,7 @@ This page has everything to help you get started with mifos android-client devel
 Getting Started with
 
 # Git & Github
-(see here)[https://github.com/openMF/android-client/wiki/Git-&-Github]
+[see here](https://github.com/openMF/android-client/wiki/Git-&-Github)
 
 # Gradle Setup
 [see here](https://github.com/openMF/android-client/wiki/Gradle-Setup)
