@@ -4,8 +4,14 @@ Assuming you have correctly setup
 * Android Studio
 
 Follow the steps below to get project up and running on the emulator or device and start developing on top of it:
+
+Clone the Project From Github to Local Machine
+* Download Zip -> Extract it to your preferred location.
+* Clone using Terminal
+* Clone using Desktop
+
 * Open **Android Studio**
-* Click on **File** -> **Open**
+* Click on **File** -> **Import**
 * Browse to the directory where you cloned openMF/android-client repo
 * Choose the android-client folder and click ok
 
