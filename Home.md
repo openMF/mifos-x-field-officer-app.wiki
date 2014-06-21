@@ -3,10 +3,7 @@ Welcome to the android-client wiki!
 This page has everything to help you get started with mifos android-client development.
 
 # Git & Github
-[see here](https://github.com/openMF/android-client/wiki/Git-&-Github)
-
-# Gradle Setup
-[see here](https://github.com/openMF/android-client/wiki/Gradle-Setup)
+[see here](https://github.com/openMF/mifosx/wiki/Github-&-Git)
 
 # Android Studio Setup
 [see here](https://github.com/openMF/android-client/wiki/Android-Studio-Setup)
