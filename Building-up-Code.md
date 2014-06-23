@@ -22,7 +22,7 @@ Follow the steps below to get project up and running on the emulator or device.
 **6. Let Android studio Import the project and Perform Gradle Initialisation, if any Error due to VCS Pops Up, click on Ignore Option**
 ![Gradle Initialisation](http://s13.postimg.org/5b791vusn/Screen_Shot_2014_06_23_at_11_03_02_am.png)
 
-**7. After gradle tasks finish you will something like this **
+**7. After gradle tasks finish you will something like this**
 ![Gradle Task Finish](http://s30.postimg.org/3ky6k4nlt/Screen_Shot_2014_06_23_at_11_03_39_am.png)
 
 **8. Now Connect your Android Phone and Run the Project by clicking on this play button or (Ctrl + R - on Windows & ^R on Mac)**
