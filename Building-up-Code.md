@@ -29,7 +29,8 @@ Follow the steps below to get project up and running on the emulator or device.
 
 ![Run Android App](http://s13.postimg.org/x8w2d2jzb/Screen_Shot_2014_06_23_at_11_04_24_am.png)
 
-**9. Now Choose your device to run the project on. (Click on Use same device for future launches) **
+**9. Now Choose your device to run the project on. (Click on Use same device for future launches)**
+
 ![Choose Launch Device](http://s23.postimg.org/z287afhvf/Screen_Shot_2014_06_23_at_11_29_18_am.png)
 
 **10. Wait for a few seconds and app should start on your device**
