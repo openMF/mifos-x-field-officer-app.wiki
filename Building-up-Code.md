@@ -16,6 +16,8 @@ Follow the steps below to get project up and running on the emulator or device.
 **4. Click on Import Project Option**
 ![Importing New Project](http://s27.postimg.org/en46lk06b/Screen_Shot_2014_06_23_at_11_00_07_am.png)
 
+*If you don't get this screen you can also Import the Project from File --> Import
+
 **5. Browse to the directory where you cloned(extracted zip) android-client repo and Click OK**
 ![Choose Project From Extracted Location](http://s24.postimg.org/nry0zarhh/Screen_Shot_2014_06_23_at_11_00_33_am.png)
 
