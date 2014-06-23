@@ -26,6 +26,7 @@ Follow the steps below to get project up and running on the emulator or device.
 ![Gradle Task Finish](http://s30.postimg.org/3ky6k4nlt/Screen_Shot_2014_06_23_at_11_03_39_am.png)
 
 **8. Now Connect your Android Phone and Run the Project by clicking on this play button or (Ctrl + R - on Windows & ^R on Mac)**
+
 ![Run Android App](http://s13.postimg.org/x8w2d2jzb/Screen_Shot_2014_06_23_at_11_04_24_am.png)
 
 **9. Now Choose your device to run the project on. (Click on Use same device for future launches) **
