@@ -3,9 +3,9 @@ Assuming you have correctly setup
 * Gradle
 * Android Studio
 
-Follow the steps below to get project up and running on the emulator or device and start developing on top of it:
+Follow the steps below to get project up and running on the emulator or device.
 
-**1. Download Zip **
+**1. Download Zip**
 ![Download Zip from Github](http://s30.postimg.org/fj3vsdzsx/Screen_Shot_2014_06_23_at_10_42_52_am.png)
 
 **2. Extract it to your preferred location **
