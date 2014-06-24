@@ -61,4 +61,5 @@ You'll get a Welcome to Android Studio Dialog. In that:
 
 5. Change SDK Home Path and select valid Target
 
+[Android Studio - How to Change Android SDK Path - Stack Overflow ](http://stackoverflow.com/questions/16581752/android-studio-how-to-change-android-sdk-path)
 ***
