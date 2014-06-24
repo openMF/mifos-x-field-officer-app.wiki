@@ -6,4 +6,4 @@ After downloading and installing Android Studio. Follow the below steps to insta
 
 1. Open your SDK Manager → Select Build Tools Version 19.1+ and Install
 
-2. Open your SDK Manager → Scroll down to Extras → Select **Google Repository** and ** Google Play Services** and Install them
+2. Open your SDK Manager → Scroll down to Extras → Select **Google Repository** and **Google Play Services** and Install them
