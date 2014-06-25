@@ -63,3 +63,6 @@ You'll get a Welcome to Android Studio Dialog. In that:
 
 [Android Studio - How to Change Android SDK Path - Stack Overflow ](http://stackoverflow.com/questions/16581752/android-studio-how-to-change-android-sdk-path)
 ***
+
+To Export an APK use default_key_store.jks
+with Password : mifos1234
