@@ -21,7 +21,7 @@ SQLite database. It is a built-in storage mechanism provided by android sdk. Sug
 
 Sync process:
 
-Data is downloaded and pushed back to the server on demand. User downloads the data and syncs it back to server when connectivity is restored.
+Data is downloaded and pushed back to the server on demand. User downloads the data and syncs it back to server when connectivity is restored. While offline, user can add/modify the data. Every record maintains a changed flag, and a sync flag. On a successful backend sync, sync flag is set to indicate that. This prevents duplicate submission of data.
 
 Security:
 
