@@ -1,0 +1,1 @@
+This document details out the design decisions for the offline module.
