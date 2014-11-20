@@ -5,9 +5,8 @@ Click this [link](http://developer.android.com/sdk/installing/studio.html#Instal
 After downloading and installing Android Studio. Follow the below steps to install the necessary tools required to build the project successfully.
 
 1. Open your SDK Manager 
-   → Select Build Tools Version 19.1+ and Install
-
-2. Open your SDK Manager 
-   → Scroll down to Extras 
-   → Select **Google Repository** and 
-            **Google Play Services** and Install them
+   * Select Build Tools Version 20 
+   * Scroll down to Extras
+       * Select 
+          * **Google Repository** 
+          * **Google Play Services** <br/> and Install them
