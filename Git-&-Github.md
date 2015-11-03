@@ -131,3 +131,14 @@ or you can also **reset** your latest commits and re-commit as one as follows:
 `git reset HEAD~2`       ... reset last two commits (uncommits all changes in last two commits back to local changes)
 
 `git status` should show last two commits as uncommitted again, then simply re-commit `git commit -a -m "my commit message"`
+
+### Squashing commits that have been pushed
+If you want to **squash** new commits with commit that has already been pushed to remote, follow the steps:
+
+`git checkout [branchname]`
+
+`git reset --soft HEAD~n` where n is the number of commits to be squashed
+
+`git commit -m "combined commit message"`
+
+`git push --force origin [branchname]`
