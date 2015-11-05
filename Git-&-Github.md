@@ -130,22 +130,22 @@ Suppose I want to squash last three commits I did on this branch into one,The co
 
 This will open up your editor with the following as for example
 
-pick f392571 Added new feature X  
+`pick f392571 Added new feature X`  
 
-pick ba9df9a Updated layout.xml  
+`pick ba9df9a Updated layout.xml`  
 
-pick df71a28 Updated string.xml  
+`pick df71a28 Updated string.xml ` 
 
 
 Now you can tell git what to do with each commit. Let’s keep the commit f392571, the one were we added our feature. We’ll squash the following two commits into the first one - leaving us with one clean commit with features X in it, including the updated layout and string xml file.
 
 Change your file to this:
 
-pick f392571 Added new feature X  
+`pick f392571 Added new feature X`  
 
-squash ba9df9a Updated layout.xml  
+`squash ba9df9a Updated layout.xml`  
 
-squash df71a28 Updated string.xml  
+`squash df71a28 Updated string.xml`  
 
 
 When done,come out of edit mode by pressing escape then save and quit your editor by pressing :x . Git will now squash the commits into one. All done!     
