@@ -85,4 +85,6 @@ App.apiManager.login(username, password, this);
 
 `PrefManager` - preferences management utility. It allows to reduce boilerplate code with creating SharedPreferences instance. 
 
-## 5. **Toaster** - simple helper utility, that allows showing Toast (short notification message)
+## 5. Toaster
+
+simple helper utility, that allows showing Toast (short notification message)
