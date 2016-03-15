@@ -1,4 +1,4 @@
-# 1. Activities
+## 1. Activities
 
 `MifosBaseActivity` - base class for all activities. 
 It contains a bunch of helpful methods for your implementation:
