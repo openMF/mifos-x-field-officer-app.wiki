@@ -1,4 +1,4 @@
-Was your pull request closed without a comment ?
+Was your pull request closed without a review and/or comment ?
 
 Here are the possible reasons : 
 
