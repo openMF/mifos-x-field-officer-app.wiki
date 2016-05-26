@@ -34,6 +34,8 @@ TO DO:
       unused variables, empty catch blocks, unnecessary objects creation and so forth.
     *  [CheckStyle](http://checkstyle.sourceforge.net/) : It ensures that [Java Language Rules]  
       (https://source.android.com/source/code-style.html#dont-ignore-exceptions). 
+    * Reference : [#PR](https://github.com/openMF/android-client/pull/281).
+
 
 - [ ]  **Refactoring and redesigning the app**
     * Restructuring the current codebase to follow the Model-View-Presenter architecture.
