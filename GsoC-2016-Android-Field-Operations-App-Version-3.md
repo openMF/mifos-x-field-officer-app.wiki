@@ -57,6 +57,8 @@ TO DO:
     * At this point we need to make sure that cached data + new requests don't hamper the user experience.
 
 
+
+
 **Phase 2** I would focus on building the additional features that I have mentioned in the proposal, feature
   enhancement and bug fixing.
 
