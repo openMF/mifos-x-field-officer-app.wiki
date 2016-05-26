@@ -13,6 +13,7 @@ The Mifos Android Client is currently in version 2. Recently, significant new en
   and new contributors.
 
 * Implementing major new functionalities like collection sheets for savings and loans at the
-group and individual, staff notifications, editing clients details, and more. An important
-point here is that there are many features listed in the mockups document of the app
-which are still not implemented, so I'd like implement as many of them as possible.
+group and individual, staff notifications, editing clients details, and more.
+
+
+##TimeLine
