@@ -29,7 +29,7 @@ TO DO:
 
 **Week 1,2 :-**
 
-- [ ]  **Code Analysis Tools Implementation.**
+- [X]  **Code Analysis Tools Implementation.**
     *  [PMD](https://pmd.github.io/) : PMD is the source code analyzer. It finds common  programming flaws like  
       unused variables, empty catch blocks, unnecessary objects creation and so forth.
     *  [CheckStyle](http://checkstyle.sourceforge.net/) : It ensures that [Java Language Rules]  
