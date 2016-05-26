@@ -21,6 +21,17 @@ will be transferred in a RESTful manner.
 
 ##TimeLine
 
- I would like to divide my tasks into #Two #Phases. #Phase #One I would primarily focus on porting current project  
-into MVP framework with Retrofit 2.0 beta 4 And writing Test cases of the current class. We should concern on the primary goals and milestones which the
+ **Phase One** I would primarily focus on porting current project into MVP framework with Retrofit 2.0 beta 4
+And writing Test cases of the current class. We should concern on the primary goals and milestones which the
 app demands in this phase.
+
+TO DO:
+
+**Week 1,2 – **
+[ ] ##Code Analysis Tools Implementation.
+    * [PMD](https://pmd.github.io/) : PMD is the source code analyzer. It finds common  programming flaws like  
+      unused variables, empty    
+      catch blocks, unnecessary objects creation and so forth.
+    * [CheckStyle](http://checkstyle.sourceforge.net/) : It ensures that [Java Language Rules]  
+      (https://source.android.com/source/code-style.html#dont-ignore-exceptions) 
+[]
