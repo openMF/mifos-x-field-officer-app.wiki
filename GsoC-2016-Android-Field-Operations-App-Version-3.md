@@ -13,7 +13,14 @@ The Mifos Android Client is currently in version 2. Recently, significant new en
   and new contributors.
 
 * Implementing major new functionalities like collection sheets for savings and loans at the
-group and individual, staff notifications, editing clients details, and more.
+  group and individual, staff notifications, editing clients details, and more.
+
+All of the above will be powered by the underlying APIs provided by the Mifos platform. The data
+will be transferred in a RESTful manner.
 
 
 ##TimeLine
+
+ I would like to divide my tasks into #Two #Phases. #Phase #One I would primarily focus on porting current project  
+into MVP framework with Retrofit 2.0 beta 4 And writing Test cases of the current class. We should concern on the primary goals and milestones which the
+app demands in this phase.
