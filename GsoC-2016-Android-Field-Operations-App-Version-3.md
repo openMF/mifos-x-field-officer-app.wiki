@@ -36,6 +36,11 @@ TO DO:
       (https://source.android.com/source/code-style.html#dont-ignore-exceptions). 
     * Reference : [#PR](https://github.com/openMF/android-client/pull/281).
 
+- [X]  **Findbugs Code Analysis Tool Implementation**
+    * [FindBugs](http://findbugs.sourceforge.net/) : This tool uses static analysis to find in java code. Unlike  
+      PMD, It uses compiled Java bytecode instead of source code.
+    * Reference : [#PR](https://github.com/openMF/android-client/pull/282).
+
 
 - [ ]  **Refactoring and redesigning the app**
     * Restructuring the current codebase to follow the Model-View-Presenter architecture.
