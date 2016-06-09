@@ -42,10 +42,11 @@ TO DO:
     * Reference : [#PR](https://github.com/openMF/android-client/pull/282).
 
 
-- [ ]  **Refactoring and redesigning the app**
+- [X]  **Refactoring and redesigning the app**
     * Restructuring the current codebase to follow the Model-View-Presenter architecture.
     * Importantly, the Model layer will be developed for this, so that all the data sources, i.e.
       Retrofit(API), Database, etc. are all at one place and all the other layer can use the abstractions.
+    * Reference : [#PR](https://github.com/openMF/android-client/pull/284) and [#PR](https://github.com/openMF/android-client/pull/286)
 
 **Week 3, 4 :-**
 
