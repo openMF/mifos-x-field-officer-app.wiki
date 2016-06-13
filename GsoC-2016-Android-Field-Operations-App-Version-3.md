@@ -50,10 +50,11 @@ TO DO:
 
 **Week 3, 4 :-**
 
-- [ ]  **Upgrading Libraries**
+- [X]  **Upgrading Libraries**
     * Upgrading to latest stable libraries, e.g. Retrofit 2, Picasso,Dagger 2 etc.
-    * Writing unit tests to increase code coverage. This is important we need to make sure future developments    
-      doesn't break the stable model layer.
+    * Writing unit tests to increase code coverage. 
+      This is important we need to make sure future developments doesn't break the stable model layer.
+    * Reference : [#PR](https://github.com/openMF/android-client/pull/288), [#PR](https://github.com/openMF/android-client/pull/290)
 
 **Week 5, 6 :-**
 
