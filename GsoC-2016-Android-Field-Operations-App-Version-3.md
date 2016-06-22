@@ -54,7 +54,7 @@ TO DO:
     * Upgrading to latest stable libraries, e.g. Retrofit 2, Picasso,Dagger 2 etc.
     * Writing unit tests to increase code coverage. 
       This is important we need to make sure future developments doesn't break the stable model layer.
-    * Reference : [#PR](https://github.com/openMF/android-client/pull/288), [#PR](https://github.com/openMF/android-client/pull/290), [#PR](https://github.com/openMF/android-client/pull/291), [#PR](https://github.com/openMF/android-client/pull/292), [#PR](https://github.com/openMF/android-client/pull/293), [#PR](https://github.com/openMF/android-client/pull/294)
+    * Reference : [#PR](https://github.com/openMF/android-client/pull/288), [#PR](https://github.com/openMF/android-client/pull/290), [#PR](https://github.com/openMF/android-client/pull/291), [#PR](https://github.com/openMF/android-client/pull/292), [#PR](https://github.com/openMF/android-client/pull/293), [#PR](https://github.com/openMF/android-client/pull/294), [#PR](https://github.com/openMF/android-client/pull/297)
 
 **Week 5, 6 :-**
 
