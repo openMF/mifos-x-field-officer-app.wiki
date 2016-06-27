@@ -58,14 +58,14 @@ TO DO:
 
 **Week 5, 6 :-**
 
-- [ ]  **Offline content availability**
+- [ ]  **[WIP] Offline content availability**
     * Offline content availability. Once we have the abstractions of MVP in place, we just need to add a data 
       source to the Model layer. Although not simple, but it will be straightforward as this will not require    
       any changes in the View and Presenter library.
     * More test cases will be required to test whether the caching goes well with the API.
     * At this point we need to make sure that cached data + new requests don't hamper the user experience.
     * Reference : DatabaseHelper Layer Completely Enable and decoupling of DataManager and DatabaseHelper class          
-      according to REST Services done. [https://github.com/openMF/android-client/pull/299](https://github.com/openMF/android-client/pull/299)
+      according to REST Services done. [#PR](https://github.com/openMF/android-client/pull/299)
 
 
 
