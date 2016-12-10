@@ -1,14 +1,27 @@
-You can build your code with Eclipse and IntelliJ Idea Studio but we at Mifos Use "Android Studio (Beta)" v0.8.14. 
+Requirements
+============
+Before you can install Android Studio, please ensure you have the Java SE Development Kit installed. The latest version can be found [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
-Click this [link](http://developer.android.com/sdk/installing/studio.html#Installing) to get complete info on Download and Setup for your OS.
+Installing Android Studio
+============
+Once you have installed the Java SE Development Kit, you can build your code. Although you can use Eclipse or IntelliJ Idea Studio, we at Mifos prefer to use Android Studio. The latest version of Android Studio for your specific OS can be found [here](https://developer.android.com/studio/index.html).
 
-After downloading and installing Android Studio. Follow the below steps to install the necessary tools required to build the project successfully.
+For complete information on how to download, install, and set up Android Studio for your specific OS, click [here](https://developer.android.com/studio/install.html).
 
-1. Open your SDK Manager 
-   * Select Build Tools Version 20 
-   * Scroll down to Extras
-       * Select 
-          * **Google Repository** 
-          * **Google Play Services** <br/> and Install them
+Building the Project
+============
+After successfully downloading and installing Android Studio, follow these steps to install the necessary tools required to build the project successfully.
 
-Note:As per the latest android-studio-bundle-141.2456560 along with the above mentioned installations( i.e Google play services and Google repository), Install all the other mandatory packages shown in SDK manager.
+1. Open Android Studio.
+2. Select "Configure". (located at the bottom right-hand corner)
+   * Then select SDK Manager from the dropdown menu.
+   * This should take you to Android SDK in the System Settings section.
+4. Select the SDK Tools tab.
+   * Scroll through and select the following:
+      * Android SDK Build-Tools
+      * Google Repository
+      * Google Play Services
+5. At the bottom right-hand corner, click apply and then ok to install.
+6. In addition to the installations described above, please install all other mandatory packages shown in the SDK Manager.
+
+Note: The latest bundle is android-studio-bundle-145.3537739-windows. (As of 12/10/2016)
