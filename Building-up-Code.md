@@ -62,6 +62,14 @@ You'll get a Welcome to Android Studio Dialog. In that:
 5. Change SDK Home Path and select valid Target
 
 [Android Studio - How to Change Android SDK Path - Stack Overflow ](http://stackoverflow.com/questions/16581752/android-studio-how-to-change-android-sdk-path)
+
+## Could not find com.google.android.gms:play-services:X.X.X
+This means we have to install or update "Google Repository"
+1. Go to SDK Manager
+
+2. Find "Google Repository" and Install it
+
+3. Restart Android Studio!!
 ***
 
 To Export an APK use default_key_store.jks
