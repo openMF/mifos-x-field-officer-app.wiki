@@ -19,7 +19,7 @@ After successfully downloading and installing Android Studio, follow these steps
 4. Select the SDK Tools tab.
    * Scroll through and select the following:
       * Android SDK Build-Tools
-         * Please install SDK 23 Build-Tools, as that is what we currently use.
+         * Please install SDK Build-Tools 24.0.2, as that is what we currently use.
       * Google Repository
       * Google Play Services
 5. At the bottom right-hand corner, click apply and then ok to install.
