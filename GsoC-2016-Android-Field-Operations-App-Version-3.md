@@ -97,7 +97,7 @@ TO DO:
 
 **Week 10-11 :-**
 
-- [ ]  **User Testing**
+- [X]  **User Testing**
        * Providing the application for users and mentors for testing and getting feedback.
        * Testing the application with different devices with different screen resolutions and identifying
          defects. Fine tuning for different screen resolutions if there are any defects.
@@ -107,5 +107,5 @@ TO DO:
 
 **Week 12 :-**
 
-- [ ]  **PlayStore Release**
+- [X]  **PlayStore Release**
        * Releasing the Version -3 of the application for final evaluation.
