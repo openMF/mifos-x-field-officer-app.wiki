@@ -58,7 +58,7 @@ TO DO:
 
 **Week 5, 6 :-**
 
-- [ ]  **[WIP] Offline content availability**
+- [X]  **[WIP] Offline content availability**
     * Offline content availability. Once we have the abstractions of MVP in place, we just need to add a data 
       source to the Model layer. Although not simple, but it will be straightforward as this will not require    
       any changes in the View and Presenter library.
