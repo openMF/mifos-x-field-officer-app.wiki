@@ -19,7 +19,7 @@ Now, since you are ready to add _your own flavor_ into the app, follow these ste
 4. Copy the contents of the `/res/values/strings.xml` file.
 5. Enter the values for the corresponding strings in the target language. 
 
-Below GIF elucidates this seemingly daunting task by translating the string `login` into  `लॉग इन करें` - the corresponding text in `Hindi (hi)`.
+Below GIF elucidates this seemingly daunting task by translating the string `login` into  `लॉग इन करें` - the corresponding text in `Hindi (hi)`. _Right click on the GIF and select 'Open in new tab' if the words are illegible._
 
 ![](https://github.com/tarun0/android-client/blob/translation/translation_instructions/translation_procedure.gif)
 
@@ -30,6 +30,7 @@ If you want, you can also utilise Android Studio's 'Translation Editor' to add t
 6. Select the string you want to translate and add the translated text.
 
 For your convenience, below GIF presents an example on how you can do that by taking `Account Number` as an example and translating it into `खाता संख्या` - the corresponding `Hindi (hi)` text. 
+_Right click on the GIF and select 'Open in new tab' if the words are illegible._
 
 ![](https://github.com/tarun0/android-client/blob/translation/translation_instructions/translation_alternative_method.gif)
 
