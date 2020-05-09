@@ -1,4 +1,4 @@
-##Project Idea and goals
+## Project Idea and goals
 
 The Mifos Android Client is currently in version 2. Recently, significant new enhancements including refactoring, implementation of material design, offline, surveys, and new functionalities have been implemented taking it from Version 1 to Version 2. Now the app is still under development and this project aims at releasing the version 3. This will add exciting new features and significant enhancements. Some of the major additions are:
 
@@ -19,7 +19,7 @@ All of the above will be powered by the underlying APIs provided by the Mifos pl
 will be transferred in a RESTful manner.
 
 
-##TimeLine
+## TimeLine
 
  **Phase One** I would primarily focus on porting current project into MVP framework with Retrofit 2.0 beta 4
 And writing Test cases of the current class. We should concern on the primary goals and milestones which the
@@ -27,7 +27,7 @@ app demands in this phase.
 
 TO DO:
 
-**Week 1,2 :-**
+**Week 1,2:-**
 
 - [X]  **Code Analysis Tools Implementation.**
     *  [PMD](https://pmd.github.io/) : PMD is the source code analyzer. It finds common  programming flaws like  
@@ -48,7 +48,7 @@ TO DO:
       Retrofit(API), Database, etc. are all at one place and all the other layer can use the abstractions.
     * Reference : [#PR](https://github.com/openMF/android-client/pull/284) and [#PR](https://github.com/openMF/android-client/pull/286)
 
-**Week 3, 4 :-**
+**Week 3, 4:-**
 
 - [X]  **Upgrading Libraries**
     * Upgrading to latest stable libraries, e.g. Retrofit 2, Picasso,Dagger 2 etc.
@@ -56,7 +56,7 @@ TO DO:
       This is important we need to make sure future developments doesn't break the stable model layer.
     * Reference : [#PR](https://github.com/openMF/android-client/pull/288), [#PR](https://github.com/openMF/android-client/pull/290), [#PR](https://github.com/openMF/android-client/pull/291), [#PR](https://github.com/openMF/android-client/pull/292), [#PR](https://github.com/openMF/android-client/pull/293), [#PR](https://github.com/openMF/android-client/pull/294), [#PR](https://github.com/openMF/android-client/pull/297)
 
-**Week 5, 6 :-**
+**Week 5, 6:-**
 
 - [X]  **[WIP] Offline content availability**
     * Offline content availability. Once we have the abstractions of MVP in place, we just need to add a data 
@@ -72,20 +72,20 @@ TO DO:
 **Phase 2** I would focus on building the additional features that I have mentioned in the proposal, feature
   enhancement and bug fixing.
 
-**Week 7 :-**
+**Week 7:-**
 
 - [ ] **Feature addition**
       * Feature addition - Implementing generate collection sheets for savings and loans for group and  
         individual.
       * Staff Notification.
 
-**Week 8 :-**
+**Week 8:-**
 
 - [ ] **Feature addition**
       * Add ability to edit clients' details and show detailed client information.
       * Adding Client notes field (Create and Retrieve).
 
-**Week 9 :-**
+**Week 9:-**
 
 - [ ]  **Feature addition**
        * Implementing Group notes (Create and Retrieve).
@@ -95,7 +95,7 @@ TO DO:
        * Withdraw, Reject, Delete Loan Application.
        * Update Loan.
 
-**Week 10-11 :-**
+**Week 10-11:-**
 
 - [X]  **User Testing**
        * Providing the application for users and mentors for testing and getting feedback.
@@ -105,7 +105,7 @@ TO DO:
        * Review by the mentors and contributors of the project. Changes according to reviews.
        * Documenting code.
 
-**Week 12 :-**
+**Week 12:-**
 
 - [X]  **PlayStore Release**
        * Releasing the Version -3 of the application for final evaluation.
