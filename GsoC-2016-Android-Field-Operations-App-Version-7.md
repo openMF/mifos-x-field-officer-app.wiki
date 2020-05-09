@@ -1,0 +1,29 @@
+## Project Idea and Goals
+
+The app is in version 6 which was extended last year by adding support for fingerprint authentication, bulk approval of tasks via Checker Inbox, migration of the project to Android X and support for Kotlin along with other bug fixes. This year, the main focus is to build new features like KYC with improved onboarding of clients, deeper integration of notifications, integrating SMS push notifications, extending support for Kotlin, improving GIS features and covering the app with automated testing.
+
+* **Integrating SMS Communications Push Notifications** - The field officer should be able to send in-app push notifications to the clients from the Mifos Field Operations Android App in the following cases:
+    - **Triggered**: When the user has applied for a loan and the loan gets approved, the user will receive a notification
+    - **Scheduled**: When the field officer wants the user to receive a notification on a scheduled date and time
+    - **Direct**: When users receive a notification when a loan payment is overdue or a happy birthday wish on his birthday
+
+* **Improved KYC / Client Onboarding**: KYC-Know Your Customer is a process by which financial institutions obtain information about the identity and address of the customers. This process helps to ensure that the services of the financial institutions are not misused. The KYC procedure is to be completed by the institutions while opening accounts and also periodically update the same.
+
+* **Deeper integration of the notifications framework** - The current implementation of notifications does not incorporate NotificationChannel due to which the notifications won’t work on devices with Android 8.0 and higher. I will solve this issue by using Notification Channels.
+ 
+* **Extending support of Kotlin**: We have to enable **Configuring Kotlin Support** in Project which was done last year but the commit was not merged. [PR Link for Configuring Kotlin in Project](https://github.com/openMF/android-client/pull/1173). Once this commit is merged, I will begin migrating the codebase to Kotlin with very small steps at the beginning as it is essential to make sure migration doesn’t break the existing functionalities
+
+* **Improved GIS Features**: The app incorporates a PathTracking feature where all the places that the Field Officer visited is shown. But the API for this feature is not functional at this moment and needs to be fixed so that I can work on this
+
+* **Redesign of UIs and Workflows**: Adding more options under settings such as user profile management, edit API Endpoints, etc. Adding FAQs activity, About and Contact Mifos Page. Implementing Instant Search Results in SearchFragment
+
+## Timeline
+
+### Phase 1 Coding
+The main focus during this phase will be to introduce new activities like About, Contact, FAQs, etc. and UI Refactorings. Notifications and Kotlin support will also be added.
+
+### Phase 2 Coding
+In this phase, I'll be integrating Push Notifications, working on improving GIS features and decide KYC Implementation in detail
+
+### Phase 3 Coding
+For the 3rd phase, I'll be implementing the KYC workflow and write test cases.
