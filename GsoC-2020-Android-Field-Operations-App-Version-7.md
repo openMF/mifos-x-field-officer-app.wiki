@@ -20,8 +20,22 @@ The app is in version 6 which was extended last year by adding support for finge
 ## Timeline
 
 ### Phase 1 Coding
-The main focus during this phase will be to introduce new activities like About, Contact, FAQs, etc. and UI Refactorings. Notifications and Kotlin support will also be added.
+The main focus during this phase will be to introduce new activities like About, Contact, FAQs, etc. and UI Refactorings. Notifications and Kotlin support will also be added.  
 
+**Week 1**  
+I will work on implementing the following activities:
+- FAQs activity
+- About Mifos Page
+- Contact Mifos Page.
+
+**Week 2**  
+- Adding options under Settings such as User Profile Management, option to change API endpoints, etc.
+- Implement Instant Search Feature in Search Fragment
+
+**Week 3 - 4**  
+
+**Week 5** 
+ 
 ### Phase 2 Coding
 In this phase, I'll be integrating Push Notifications, working on improving GIS features and decide KYC Implementation in detail
 
