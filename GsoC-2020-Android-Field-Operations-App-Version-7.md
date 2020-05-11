@@ -32,12 +32,38 @@ I will work on implementing the following activities:
 - Adding options under Settings such as User Profile Management, option to change API endpoints, etc.
 - Implement Instant Search Feature in Search Fragment
 
-**Week 3 - 4**  
+**Week 3 and 4**  
+- Improving notifications implementation
+- Adding **See All Notifications** Activity
 
 **Week 5** 
- 
+- Kotlin Support
+- Converting java files to Kotlin
+
 ### Phase 2 Coding
 In this phase, I'll be integrating Push Notifications, working on improving GIS features and decide KYC Implementation in detail
 
+**Week 6 and 7**
+- Implementing Firebase Cloud Messaging to develop push notifications feature
+
+**Week 8**
+- Improving GIS Features
+- Adding the Time Analysis Activity
+
+**Week 9**
+- Work on any backlogs from previous tasks
+- Bug fixes and other improvements
+- Finalizing the workflow of KYC and Onboarding
+
 ### Phase 3 Coding
 For the 3rd phase, I'll be implementing the KYC workflow and write test cases.
+
+**Week 10 and 11**
+- Implement KYC and Client Onboarding
+
+**Week 12 and 13**
+- Writing test cases to cover all the presenters and UI components
+- Working on backlogs from previous tasks if any
+
+**Week 14**
+- Complete any remaining documentation
