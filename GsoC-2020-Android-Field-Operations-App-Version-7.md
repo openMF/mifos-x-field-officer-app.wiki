@@ -15,55 +15,60 @@ The app is in version 6 which was extended last year by adding support for finge
 
 * **Improved GIS Features**: The app incorporates a PathTracking feature where all the places that the Field Officer visited is shown. But the API for this feature is not functional at this moment and needs to be fixed so that I can work on this
 
-* **Redesign of UIs and Workflows**: Adding more options under settings such as user profile management, edit API Endpoints, etc. Adding FAQs activity, About and Contact Mifos Page. Implementing Instant Search Results in SearchFragment
+* **Redesign of UIs and Workflows**: Adding more options under settings such as user profile management, edit API Endpoints, etc. Adding FAQs activity, About, and Contact Mifos Page. Implementing Instant Search Results in SearchFragment
 
 ## Timeline
 
 ### Phase 1 Coding
-The main focus during this phase will be to introduce new activities like About, Contact, FAQs, etc. and UI Refactorings. Notifications and Kotlin support will also be added.  
+The main focus during this phase will be to introduce new activities like UI Refactorings and enhancements, integration notification framework, few additional features. 
 
 **Week 1**  
 I will work on implementing the following activities:
-- FAQs activity
-- About Mifos Page
-- Contact Mifos Page.
+
+- Bottom navigation
+- Floating action button for adding new clients, groups, and centers.
 
 **Week 2**  
-- Adding options under Settings such as User Profile Management, option to change API endpoints, etc.
+- Add a quick guide feature
 - Implement Instant Search Feature in Search Fragment
+- Complete discussed UI enhancements.
 
 **Week 3 and 4**  
-- Improving notifications implementation
-- Adding **See All Notifications** Activity
+- Change the language feature in the app.
+- Dark mode feature
+- Adding See All Notifications Activity
 
 **Week 5** 
-- Kotlin Support
-- Converting java files to Kotlin
+- Deeper integration of notification framework
+- Complete the pending UI enhancement
 
 ### Phase 2 Coding
-In this phase, I'll be integrating Push Notifications, working on improving GIS features and decide KYC Implementation in detail
+In this phase, I'll be integrating Push Notifications, some additional feature, and decide KYC Implementation in detail
 
 **Week 6 and 7**
 - Implementing Firebase Cloud Messaging to develop push notifications feature
 
 **Week 8**
-- Improving GIS Features
-- Adding the Time Analysis Activity
+- Add an email receipt feature. 
+- Improve the workflow of KYC and Onboarding 
 
 **Week 9**
-- Work on any backlogs from previous tasks
-- Bug fixes and other improvements
-- Finalizing the workflow of KYC and Onboarding
+- Implement KYC and Client Onboarding.
+- Fix any potential bug if raised due to implementing the
+above-discussed features.
 
 ### Phase 3 Coding
-For the 3rd phase, I'll be implementing the KYC workflow and write test cases.
+For the 3rd phase, I'll be implementing the GIS features, some additional features, and write test cases.
 
 **Week 10 and 11**
-- Implement KYC and Client Onboarding
+- Improving GIS Features
+- Notes feature
 
 **Week 12 and 13**
+- Profile page for user
 - Writing test cases to cover all the presenters and UI components
-- Working on backlogs from previous tasks if any
+- Fix any potential bug if raised due to implementing the
+above-discussed features.
 
 **Week 14**
 - Complete any remaining documentation
