@@ -29,16 +29,16 @@ I will work on implementing the following activities:
 - Floating action button for adding new clients, groups, and centers.
 
 **Week 2**  
-- Add a quick guide feature
-- Implement Instant Search Feature in Search Fragment
+- Add a quick guide feature.
+- Implement Instant Search Feature in Search Fragment.
 - Complete discussed UI enhancements.
 
-**Week 3 and 4**  
+**Week 3**  
 - Change the language feature in the app.
-- Dark mode feature
-- Adding See All Notifications Activity
+- Dark mode feature.
+- Adding See All Notifications Activity.
 
-**Week 5** 
+**Week 4 and 5** 
 - Deeper integration of notification framework
 - Complete the pending UI enhancement
 
@@ -50,7 +50,7 @@ In this phase, I'll be integrating Push Notifications, some additional feature, 
 
 **Week 8**
 - Add an email receipt feature. 
-- Improve the workflow of KYC and Onboarding 
+- Improve the workflow of KYC and Onboarding.
 
 **Week 9**
 - Implement KYC and Client Onboarding.
@@ -65,8 +65,8 @@ For the 3rd phase, I'll be implementing the GIS features, some additional featur
 - Notes feature
 
 **Week 12 and 13**
-- Profile page for user
-- Writing test cases to cover all the presenters and UI components
+- Profile page for the user.
+- Writing test cases to cover all the presenters and UI components.
 - Fix any potential bug if raised due to implementing the
 above-discussed features.
 
