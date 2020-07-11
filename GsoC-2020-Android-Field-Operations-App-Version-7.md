@@ -49,7 +49,6 @@ In this phase, I'll be integrating Push Notifications, some additional feature, 
 - Implementing Firebase Cloud Messaging to develop push notifications feature
 
 **Week 8**
-- Add an email receipt feature. 
 - Improve the workflow of KYC and Onboarding.
 
 **Week 9**
