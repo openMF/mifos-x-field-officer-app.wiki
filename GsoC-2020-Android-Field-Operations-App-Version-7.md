@@ -53,7 +53,6 @@ In this phase, I'll be integrating Push Notifications, some additional feature, 
 
 **Week 9**
 - Implement KYC and Client Onboarding.
-- Edit API end point support
 - Fix any potential bug if raised due to implementing them
 above-discussed features.
 
