@@ -52,7 +52,7 @@ In this phase, I'll be integrating Push Notifications, some additional feature, 
 - Improve the workflow of KYC and Onboarding.
 
 **Week 9**
-- Implement KYC and Client Onboarding.
+- Start working on GIS feture
 - Fix any potential bug if raised due to implementing them
 above-discussed features.
 
@@ -64,8 +64,7 @@ For the 3rd phase, I'll be implementing the GIS features, some additional featur
 - Notes feature
 
 **Week 12 and 13**
-- Profile page for the user.
-- Writing test cases to cover all the presenters and UI components.
+- Implement KYC and Client Onboarding.
 - Fix any potential bug if raised due to implementing the
 above-discussed features.
 
