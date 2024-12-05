@@ -131,3 +131,6 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 # Navigation and Workflow
 * Login to the application using mifos and password as the username and password respectively.
 * Upon clicking login, you will see the passcode screen. You can either enter the passcode or skip this part.
+* In the dashboard page you can find the search bar,  enter either a name or acc number or external id to search for a client, center etc.
+* In the top left, you can filter out the searches accordingly.
+* Ticking on the Exact match will only show the searches that exactly match the entered string.
