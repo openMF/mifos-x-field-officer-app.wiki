@@ -1,7 +1,129 @@
-HandBook update
+## Purpose
+This handbook provides comprehensive documentation [MifosX](https://github.com/openMF/android-client) Android client application.
 
-// Regarding the project and arch 
+## Project Details
+1. This is an Android Application built on top of the [MifosX](https://mifosforge.jira.com/wiki/spaces/MIFOSX/overview) platform and written in Kotlin and jetpack compose.
 
-// clickable list of features (Onclick take you to the section)
+2. It is developed for field officers using which they process transactions, keep track of their client’s data, center records, group details, different types of accounts (loan, savings and recurring) of the client, run reports of clients, etc.
 
-// Feature section
+## Features
+### Dashboard
+* Search
+> 1. Name
+> 2. Account number
+> 3. External Id
+>>
+
+* Filter Search
+> 1. Group
+> 2. Client
+> 3. Savings Account
+> 4. Loan Account
+>>
+
+***
+
+### Client : 
+* Create New Client.
+* Activate Client.
+* Get Client details 
+> 1. Activation Date
+> 2. External Id
+> 3. Account number.
+> 4. Office
+> 5. Mobile Number
+> 6. Group
+> 7. Loan Accounts
+> 8. Savings Accounts
+> > 
+
+* Sync All Information of clients
+* Add Loan Account.
+* Add savings Account.
+* View and add Charges.
+* View and add Documents.
+* View and add Identifiers.
+* View and add Notes.
+* Pinpoint Locations.
+* Participate in Surveys.
+* Upload Your Signature.
+
+***
+
+### Centers:
+* Create New Center.
+* Activate Center.
+* Get Center details 
+> 1. Activation Date
+> 2. Next meeting Date
+> 3. Meeting Frequency
+> 4. Staff Name
+>>
+* Summary Info 
+> Active Clients, loans, Borrowers etc
+>>
+
+* Sync All Information of centers.
+* Add Savings Accounts.
+* View Group List.
+
+***
+
+### Groups:
+* Create New Group.
+* Activate Group.
+* Get Group details 
+* Add Savings Accounts.
+* Add Loan Accounts.
+* View and add Documents.
+* View and add Notes.
+
+***
+
+### Checker Inbox & Tasks
+* Checker Inbox
+> 1. Filter Search.
+> 2. Approve Task
+> 3. Delete Task
+> 4. Reject Task 
+>>
+* Client Approval 
+* Loan approval
+* Loan Disbursal
+* Reschedule Loan
+
+***
+### Individual Collection Sheet
+* Generate New Sheet
+* View Saved Sheet
+***
+
+### Collection Sheet
+* Generate New Sheet
+* View Saved Sheet
+***
+
+### Run Reports
+ *run report using Office name and Loan Officer.
+ * Export CSV
+***
+### Path Tracker
+* can be used after allowing access to device location.
+***
+### Settings
+* Sync Survey
+> sync all information of the surveys
+>>
+* Change Language
+* Change Theme (dark, light and system )
+* Change Passcode.
+* Update Instance URL
+* Update Server Config
+***
+### About
+* find more info about the project in this section.
+***
+### Offline Sync
+***
+### Offline mode
+***
