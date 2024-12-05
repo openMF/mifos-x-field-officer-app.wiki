@@ -6,7 +6,7 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 
 2. It is developed for field officers using which they process transactions, keep track of their client’s data, center records, group details, different types of accounts (loan, savings and recurring) of the client, run reports of clients, etc.
 
-## Features
+# Features
 ### Dashboard
 * Search
 > 1. Name
