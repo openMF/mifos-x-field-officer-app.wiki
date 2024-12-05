@@ -127,3 +127,7 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 ***
 ### Offline mode
 ***
+
+# Navigation and Workflow
+* Login to the application using mifos and password as the username and password respectively.
+* Upon clicking login, you will see the passcode screen. You can either enter the passcode or skip this part.
