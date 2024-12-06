@@ -8,7 +8,7 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 
 # Features
 - [Dashboard](https://github.com/openMF/android-client/wiki/Android%E2%80%90Client-HandBook/_edit#dashboard)
-- [Clients](https://github.com/openMF/android-client/wiki/Android%E2%80%90Client-HandBook/_edit#client-)
+- [Clients](https://github.com/openMF/android-client/wiki/Android%E2%80%90Client-HandBook#client-)
 
 
 
