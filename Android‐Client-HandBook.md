@@ -133,7 +133,7 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 ### Offline mode
 ***
 
-# Navigation and Workflow
+# A beginners intro to the overall project features.
 * Login to the application using mifos and password as the username and password respectively.
 * Upon clicking login, you will see the passcode screen. You can either enter the passcode or skip this part.
 * In the dashboard page you can find the search bar,  enter either a name or acc number or external id to search for a client, center etc.
