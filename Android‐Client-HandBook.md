@@ -181,4 +181,13 @@ https://github.com/user-attachments/assets/c7e01b58-c60c-4024-8a56-c569249569c9
 * You can see the charges by clicking it or add a charge by clicking the '+' icon in the top left.
 #### Documents, Identifiers.
 * These pages are structured in a similar fashion to charges.
-
+#### More Client Info.
+* upon clicking this, you can find even more details.
+#### Notes
+* You can add notes to the selected client here.
+#### Pinpoint location
+* Upon allowing access to location (you can find it in the top lift upon clicking) pinpoint location can be added.
+#### Survey
+* upon clicking this, a number of surveys can be found and be answered.
+#### Upload Signature.
+* You can upload your signature from the gallery. the icon can be found in the top left once you select it.
