@@ -251,4 +251,11 @@ https://github.com/user-attachments/assets/c7e01b58-c60c-4024-8a56-c569249569c9
 * System theme will read the current theme on your mobile and implement it on the app too.
 * Light and Dark Theme function by changing the overall theme to either White or Black color based themes.
 
- 
+#### Change Passcode
+* Remember he required to add a passcode at the time of login??? Well this is the place where you can update and change it if you want !!!
+
+#### Instance URL
+* You can update the instance URL from here.
+
+#### Server Config
+* By giving the required info such as protocol, endpoint, API path, port, tenant,  the server's configuration can be changed!!
