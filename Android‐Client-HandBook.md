@@ -7,12 +7,9 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 2. It is developed for field officers using which they process transactions, keep track of their client’s data, center records, group details, different types of accounts (loan, savings and recurring) of the client, run reports of clients, etc.
 
 # Features
-- [Dashboard](https://github.com/openMF/android-client/wiki/Android%E2%80%90Client-HandBook#dashboard) - WIP Gyan
-- [Clients](https://github.com/openMF/android-client/wiki/Android%E2%80%90Client-HandBook#client-)
+### [Dashboard](https://github.com/Darkeye14/android-client/wiki/android-Client-Handbook#dashboard-1)
+![WhatsApp Image 2024-12-12 at 22 45 03_d133d4d6](https://github.com/user-attachments/assets/9b82807c-712e-48c5-8534-ffc0ab7e731a)
 
-
-
-### Dashboard
 * Search
 > 1. Name
 > 2. Account number
@@ -28,7 +25,9 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 
 ***
 
-### Client : 
+### [Client](https://github.com/Darkeye14/android-client/wiki/android-Client-Handbook#client) : 
+![WhatsApp Image 2024-12-12 at 22 45 03_6d214c1f](https://github.com/user-attachments/assets/786af4d2-c937-4874-b134-fe88d37ca417)
+
 * Create New Client.
 * Activate Client.
 * Get Client details 
@@ -38,8 +37,8 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 > 4. Office
 > 5. Mobile Number
 > 6. Group
-> 7. Loan Accounts
-> 8. Savings Accounts
+> 7. [Loan Accounts](https://github.com/Darkeye14/android-client/wiki/android-Client-Handbook#add-loansavings-account)
+> 8. [Savings Accounts](https://github.com/Darkeye14/android-client/wiki/android-Client-Handbook#add-loansavings-account)
 > > 
 
 * Sync All Information of clients
@@ -55,7 +54,9 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 
 ***
 
-### Centers:
+### [Centers](https://github.com/Darkeye14/android-client/wiki/android-Client-Handbook#center):
+![WhatsApp Image 2024-12-12 at 22 45 03_dc3e7e99](https://github.com/user-attachments/assets/809a06ce-11a3-4bcb-b57c-cefa19b6c5bf)
+
 * Create New Center.
 * Activate Center.
 * Get Center details 
@@ -75,6 +76,8 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 ***
 
 ### Groups:
+![WhatsApp Image 2024-12-12 at 22 45 04_1944a78f](https://github.com/user-attachments/assets/b163d808-6685-46d4-b1d1-356036256365)
+
 * Create New Group.
 * Activate Group.
 * Get Group details 
@@ -86,6 +89,10 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 ***
 
 ### Checker Inbox & Tasks
+
+https://github.com/user-attachments/assets/9ad64511-003d-4730-b885-f0bba391058f
+
+
 * Checker Inbox
 > 1. Filter Search.
 > 2. Approve Task
@@ -99,23 +106,39 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 
 ***
 ### Individual Collection Sheet
+
+https://github.com/user-attachments/assets/044b71b6-15c1-4654-98a4-a1a9af1d910e
+
+
 * Generate New Sheet
 * View Saved Sheet
 ***
 
 ### Collection Sheet
+
+https://github.com/user-attachments/assets/40bf0f6c-6371-47f6-a433-bd4fffe4f401
+
 * Generate New Sheet
 * View Saved Sheet
 ***
 
 ### Run Reports
+
+https://github.com/user-attachments/assets/fcedcb3b-5830-4cc2-8202-f1e11d6fedcf
+
+
  *run report using Office name and Loan Officer.
  * Export CSV
 ***
 ### Path Tracker
+![WhatsApp Image 2024-12-12 at 23 05 35_4ebe1c1f](https://github.com/user-attachments/assets/7a004bc0-6f0b-49bd-aeee-45be30644d17)
+
 * can be used after allowing access to device location.
 ***
 ### Settings
+
+https://github.com/user-attachments/assets/c7e01b58-c60c-4024-8a56-c569249569c9
+
 * Sync Survey
 > sync all information of the surveys
 >>
@@ -126,6 +149,8 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 * Update Server Config
 ***
 ### About
+![WhatsApp Image 2024-12-12 at 23 05 35_6a346b3b](https://github.com/user-attachments/assets/27fcfcea-89d4-4dc2-92bc-b0d2f3b3bc40)
+
 * find more info about the project in this section.
 ***
 ### Offline Sync
@@ -133,13 +158,16 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 ### Offline mode
 ***
 
-# A beginners intro to the overall project features.
+# Navigation and Workflow
+
+### login
+
 * Login to the application using mifos and password as the username and password respectively.
 * Upon clicking login, you will see the passcode screen. You can either enter the passcode or skip this part.
+### dashboard
 * In the dashboard page you can find the search bar,  enter either a name or acc number or external id to search for a client, center etc.
 * In the top left, you can filter out the searches accordingly.
 * Ticking on the Exact match will only show the searches that exactly match the entered string.
-
 ### client
 * In the bottom bar, on clicking the Clients icon, you will see the list of clients created.
 * upon clicking any of the clients there, client details can be found.
@@ -153,3 +181,4 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 * You can see the charges by clicking it or add a charge by clicking the '+' icon in the top left.
 #### Documents, Identifiers.
 * These pages are structured in a similar fashion to charges.
+
