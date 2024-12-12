@@ -168,6 +168,7 @@ https://github.com/user-attachments/assets/c7e01b58-c60c-4024-8a56-c569249569c9
 * In the dashboard page you can find the search bar,  enter either a name or acc number or external id to search for a client, center etc.
 * In the top left, you can filter out the searches accordingly.
 * Ticking on the Exact match will only show the searches that exactly match the entered string.
+
 ### client
 * In the bottom bar, on clicking the Clients icon, you will see the list of clients created.
 * upon clicking any of the clients there, client details can be found.
@@ -191,3 +192,29 @@ https://github.com/user-attachments/assets/c7e01b58-c60c-4024-8a56-c569249569c9
 * upon clicking this, a number of surveys can be found and be answered.
 #### Upload Signature.
 * You can upload your signature from the gallery. the icon can be found in the top left once you select it.
+
+### Checker Inbox & Task
+#### checker inbox:
+* when you click this, you will see a list of inboxes. Using the search bar at the top, searches can be performed. in the same search bar towards right, filters can be applied by giving necessary details.
+
+* Upon pressing and holding a task, you will find 3 option at the top. The tick option will approve the task, the cross will close it and the bin option will delete it completely.
+
+#### Client Approval
+* Here Clients can be approved. (Not implemented yet).
+
+#### Loan Approval
+* Here Loans can be approved. (Not implemented yet).
+
+#### Loan Disbursal
+* here loans can be actually released to the borrower's use (Not implemented yet).
+
+#### Reschedule Loan
+* (Not yet implemented)
+
+### Individual Collection Sheets
+
+* You can generate a new sheet by filling in the required details such as office, repayment date and staff. Upon clicking generate, you will see a pop up message using which you can see the list of appropriate sheets. 
+
+* You can also see the saved Individual collecting sheets by clicking on the Saved Button present in the left.
+
+* You can also clear the entry by clicking the clear option.
