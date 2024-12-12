@@ -218,3 +218,17 @@ https://github.com/user-attachments/assets/c7e01b58-c60c-4024-8a56-c569249569c9
 * You can also see the saved Individual collecting sheets by clicking on the Saved Button present in the left.
 
 * You can also clear the entry by clicking the clear option.
+
+### Collection Sheets
+
+* You can generate a new sheet by filling in the required details such as office, repayment date and staff. Upon clicking generate, you will see a pop up message using which you can see the list of appropriate sheets. 
+
+* You can also see the saved collection sheets by clicking on the Saved Button present in the left.
+
+* You can also clear the entry by clicking the clear option.
+
+### Run Reports:
+
+* Once you click this, you will see a list of different entities.
+* in the top left, you will see "Client" and an arrow. Upon clicking that, you can see a dropdown list of other modules.
+* once you click any of the list entity, you will see a screen with "run report " text in the top left, upon clicking that, the reports will start to run.
