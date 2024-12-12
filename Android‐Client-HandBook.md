@@ -29,6 +29,10 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 ![WhatsApp Image 2024-12-12 at 22 45 03_6d214c1f](https://github.com/user-attachments/assets/786af4d2-c937-4874-b134-fe88d37ca417)
 
 * Create New Client.
+
+https://github.com/user-attachments/assets/7099cdd4-a386-4d69-a438-7e5e6095bd62
+
+
 * Activate Client.
 * Get Client details 
 > 1. Activation Date
@@ -42,6 +46,16 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 > > 
 
 * Sync All Information of clients
+
+https://github.com/user-attachments/assets/dbe39aae-f3a1-403d-bd85-e291a06ce236
+
+
+https://github.com/user-attachments/assets/6b86cb0d-515d-4f90-bfb2-e5d5da3525d4
+
+
+https://github.com/user-attachments/assets/f4a79f24-d60c-41d3-bf22-7e9f0a64fb66
+
+
 * Add Loan Account.
 * Add savings Account.
 * View and add Charges.
@@ -70,6 +84,7 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 >>
 
 * Sync All Information of centers.
+
 * Add Savings Accounts.
 * View Group List.
 
