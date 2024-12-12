@@ -232,3 +232,23 @@ https://github.com/user-attachments/assets/c7e01b58-c60c-4024-8a56-c569249569c9
 * Once you click this, you will see a list of different entities.
 * in the top left, you will see "Client" and an arrow. Upon clicking that, you can see a dropdown list of other modules.
 * once you click any of the list entity, you will see a screen with "run report " text in the top left, upon clicking that, the reports will start to run.
+
+### Path tracker.
+
+* Upon clicking this button you will see a screen with a "lens icon " in the top left. 
+* Clicking that will need you to give location access to the app. Once the location permission has been provided , the path and the location can be tracked.
+
+### Settings
+
+#### Sync Survey
+* Upon clicking this, the surveys are synced automatically without any permissions required.
+
+#### Language
+* Clicking this will enable you to change the language of the app to any required language of your choice.
+
+#### Theme
+* using this, you can change the theme of the app. 
+* System theme will read the current theme on your mobile and implement it on the app too.
+* Light and Dark Theme function by changing the overall theme to either White or Black color based themes.
+
+ 
