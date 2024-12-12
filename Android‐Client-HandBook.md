@@ -25,7 +25,7 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 
 ***
 
-### [Client](https://github.com/Darkeye14/android-client/wiki/android-Client-Handbook#client) : 
+### [Client](https://github.com/openMF/android-client/wiki/Android%E2%80%90Client-HandBook#client) : 
 ![WhatsApp Image 2024-12-12 at 22 45 03_6d214c1f](https://github.com/user-attachments/assets/786af4d2-c937-4874-b134-fe88d37ca417)
 
 * Create New Client.
@@ -68,7 +68,7 @@ https://github.com/user-attachments/assets/f4a79f24-d60c-41d3-bf22-7e9f0a64fb66
 
 ***
 
-### [Centers](https://github.com/Darkeye14/android-client/wiki/android-Client-Handbook#center):
+### Centers:
 ![WhatsApp Image 2024-12-12 at 22 45 03_dc3e7e99](https://github.com/user-attachments/assets/809a06ce-11a3-4bcb-b57c-cefa19b6c5bf)
 
 * Create New Center.
