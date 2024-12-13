@@ -90,7 +90,7 @@ https://github.com/user-attachments/assets/f4a79f24-d60c-41d3-bf22-7e9f0a64fb66
 
 ***
 
-### [Groups]([Client](https://github.com/openMF/android-client/wiki/Android%E2%80%90Client-HandBook#groups)):
+### [Groups](https://github.com/openMF/android-client/wiki/Android%E2%80%90Client-HandBook/_edit#groups-1):
 ![WhatsApp Image 2024-12-12 at 22 45 04_1944a78f](https://github.com/user-attachments/assets/b163d808-6685-46d4-b1d1-356036256365)
 
 * Create New Group.
@@ -208,6 +208,37 @@ https://github.com/user-attachments/assets/c7e01b58-c60c-4024-8a56-c569249569c9
 #### Upload Signature.
 * You can upload your signature from the gallery. the icon can be found in the top left once you select it.
 
+### Center
+* You can create a new center by clicking the FAB button (the "+" icon).
+* Fill out the text fields, such as Name and Office, and select the ✅ checkbox. When selected, it will show you to choose the center's activation date.
+* Finally, click the Create button to complete the process and create the new center.
+
+#### View Centers:
+* After creating a center, you can see a list of all the centers you’ve created.
+
+#### View Center Details:
+* By clicking on any center, you can view detailed information, including:
+> Center Name
+> Activation Date
+> Next Meeting On
+> Staff Name
+>>
+#### Summary Information:
+* The summary section provides insights into:
+> Active Clients
+> Active Group Loans
+> Active Client Loans
+> Active Group Borrowers
+> Active Client Borrowers
+> Active Overdue Group Loans
+>>
+
+#### Additional Options:
+* By clicking on the three-dot menu in the top-right corner, you can access the following options:
+> Add Savings Account
+> Group List
+>>
+
 ### Groups
 * You can create a new group by clicking the FAB button (the "+" icon).
 * Fill out the text fields, such as Group Name, Office, Submit Date, and External ID.
@@ -217,7 +248,7 @@ https://github.com/user-attachments/assets/c7e01b58-c60c-4024-8a56-c569249569c9
 #### After creation of Group:
 * After creating a group, you can view its details and associated accounts on the Group Details screen.
 
-####Group Information
+#### Group Information
 * Group Name: Displays the name of the group.
 * External ID: Shows the unique identifier assigned to the group.
 * Activation Date: Indicates the date when the group was activated.
