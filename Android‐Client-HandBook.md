@@ -68,7 +68,7 @@ https://github.com/user-attachments/assets/f4a79f24-d60c-41d3-bf22-7e9f0a64fb66
 
 ***
 
-### [Centers](https://github.com/openMF/android-client/wiki/Android%E2%80%90Client-HandBook/_edit#center):
+### [Centers](https://github.com/openMF/android-client/wiki/Android%E2%80%90Client-HandBook#center):
 ![WhatsApp Image 2024-12-12 at 22 45 03_dc3e7e99](https://github.com/user-attachments/assets/809a06ce-11a3-4bcb-b57c-cefa19b6c5bf)
 
 * Create New Center.
@@ -90,7 +90,7 @@ https://github.com/user-attachments/assets/f4a79f24-d60c-41d3-bf22-7e9f0a64fb66
 
 ***
 
-### [Groups](https://github.com/openMF/android-client/wiki/Android%E2%80%90Client-HandBook/_edit#groups-1):
+### [Groups](https://github.com/openMF/android-client/wiki/Android%E2%80%90Client-HandBook#groups-1):
 ![WhatsApp Image 2024-12-12 at 22 45 04_1944a78f](https://github.com/user-attachments/assets/b163d808-6685-46d4-b1d1-356036256365)
 
 * Create New Group.
