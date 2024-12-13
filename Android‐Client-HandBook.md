@@ -71,11 +71,11 @@ https://github.com/user-attachments/assets/f4a79f24-d60c-41d3-bf22-7e9f0a64fb66
 ### [Centers](https://github.com/openMF/android-client/wiki/Android%E2%80%90Client-HandBook#center):
 ![WhatsApp Image 2024-12-12 at 22 45 03_dc3e7e99](https://github.com/user-attachments/assets/809a06ce-11a3-4bcb-b57c-cefa19b6c5bf)
 
+https://github.com/user-attachments/assets/d382d55c-5af8-4d49-bceb-e796d3865252
 
 * Create New Center.
 
-https://github.com/user-attachments/assets/2eb65bb4-e122-4c4f-b612-0f5521d6cb3a
-
+Uploading WhatsApp Video 2024-12-13 at 18.00.34_25528e13.mp4…
 
 * Activate Center.
 * Get Center details 
@@ -87,9 +87,6 @@ https://github.com/user-attachments/assets/2eb65bb4-e122-4c4f-b612-0f5521d6cb3a
 * Summary Info 
 > Active Clients, loans, Borrowers etc
 >>
-
-https://github.com/user-attachments/assets/f98d36b4-60ef-4f7f-b728-a83d11054fbe
-
 
 * Sync All Information of centers.
 
