@@ -90,7 +90,7 @@ https://github.com/user-attachments/assets/f4a79f24-d60c-41d3-bf22-7e9f0a64fb66
 
 ***
 
-### Groups:
+### [Groups]([Client](https://github.com/openMF/android-client/wiki/Android%E2%80%90Client-HandBook#groups)):
 ![WhatsApp Image 2024-12-12 at 22 45 04_1944a78f](https://github.com/user-attachments/assets/b163d808-6685-46d4-b1d1-356036256365)
 
 * Create New Group.
@@ -207,6 +207,64 @@ https://github.com/user-attachments/assets/c7e01b58-c60c-4024-8a56-c569249569c9
 * upon clicking this, a number of surveys can be found and be answered.
 #### Upload Signature.
 * You can upload your signature from the gallery. the icon can be found in the top left once you select it.
+
+### Groups
+* You can create a new group by clicking the FAB button (the "+" icon).
+* Fill out the text fields, such as Group Name, Office, Submit Date, and External ID.
+* Select the ✅ checkbox for Activation Date. When selected, it will allow you to choose the group's activation date.
+* Finally, click the Submit button to complete the process and create the new group.
+
+#### After creation of Group:
+* After creating a group, you can view its details and associated accounts on the Group Details screen.
+
+####Group Information
+* Group Name: Displays the name of the group.
+* External ID: Shows the unique identifier assigned to the group.
+* Activation Date: Indicates the date when the group was activated.
+* Office: Specifies the office to which the group is linked.
+* Staff: Lists the staff member(s) managing the group.
+
+#### Accounts Section
+* This section provides a detailed view of the group's Loan Accounts and Savings Accounts.
+#### Loan Accounts
+* Lists all loan accounts associated with the group.
+* Includes the account name, number, and an indicator (e.g., green dot) to show account status.
+
+#### Savings Accounts
+* Lists all savings accounts linked to the group.
+* Displays account details such as product name, number, and an indicator for account status
+
+#### Options in the Three-Dot Menu:
+
+#### Add Loan Account
+* Allows you to create a new loan account for the group.
+* Upon selecting this option, you'll be redirected to a form where you can input the necessary loan account details and link it to the group.
+
+#### Add Savings Account
+* Enables you to set up a savings account for the group.
+* This option will guide you to a form to enter savings account details, ensuring easy linkage to the group.
+
+#### Documents
+* This section allows you to upload and manage documents associated with the group.
+* To upload a document:
+> Name: Enter the name of the document.
+> Description: Provide a brief description of the document.
+> File Selection: Click the "Browse" button to select the file you wish to upload.
+> Upload: Once all fields are filled, click the "Upload" button to save the document.
+>>
+
+* This feature is useful for maintaining important files or records directly within the group details.
+#### Group Clients
+* Displays a list of all clients associated with the group.
+* This section lets you view client details, add new clients, or update client information as needed.
+
+#### More Group Info
+* Offers additional information about the group, such as extended details or custom fields not displayed in the main group overview.
+* This section is useful for accessing supplementary data specific to the group.
+
+#### Notes
+* Allows you to add, view, or manage notes related to the group.
+* Notes can be used to document important updates, reminders, or other relevant information about the group.
 
 ### Checker Inbox & Task
 #### checker inbox:
