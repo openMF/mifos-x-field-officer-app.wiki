@@ -98,6 +98,10 @@ Uploading WhatsApp Video 2024-12-13 at 18.00.34_25528e13.mp4…
 ### [Groups](https://github.com/openMF/android-client/wiki/Android%E2%80%90Client-HandBook#groups-1):
 ![WhatsApp Image 2024-12-12 at 22 45 04_1944a78f](https://github.com/user-attachments/assets/b163d808-6685-46d4-b1d1-356036256365)
 
+https://github.com/user-attachments/assets/22570443-f7fd-4563-8ba4-b0798238ff0c
+
+https://github.com/user-attachments/assets/988be9d4-f98e-461f-9190-769c3e140412
+
 * Create New Group.
 * Activate Group.
 * Get Group details 
