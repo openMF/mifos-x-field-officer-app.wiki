@@ -7,6 +7,12 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 2. It is developed for field officers using which they process transactions, keep track of their client’s data, center records, group details, different types of accounts (loan, savings and recurring) of the client, run reports of clients, etc.
 
 # Features
+- Dashboard
+- Groups
+- Clients
+- Savings 
+- Loans
+
 ### [Dashboard](https://github.com/Darkeye14/android-client/wiki/android-Client-Handbook#dashboard-1)
 ![WhatsApp Image 2024-12-12 at 22 45 03_d133d4d6](https://github.com/user-attachments/assets/9b82807c-712e-48c5-8534-ffc0ab7e731a)
 
