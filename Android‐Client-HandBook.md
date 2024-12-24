@@ -47,8 +47,8 @@ https://github.com/user-attachments/assets/7099cdd4-a386-4d69-a438-7e5e6095bd62
 > 4. Office
 > 5. Mobile Number
 > 6. Group
-> 7. [Loan Accounts](https://github.com/Darkeye14/android-client/wiki/android-Client-Handbook#add-loansavings-account)
-> 8. [Savings Accounts](https://github.com/Darkeye14/android-client/wiki/android-Client-Handbook#add-loansavings-account)
+> 7. [Loan Accounts](https://github.com/openMF/android-client/wiki/Android%E2%80%90Client-HandBook#add-loansavings-account)
+> 8. [Savings Accounts](https://github.com/openMF/android-client/wiki/Android%E2%80%90Client-HandBook#add-loansavings-account)
 > > 
 
 * Sync All Information of clients
