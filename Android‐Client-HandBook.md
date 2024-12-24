@@ -13,7 +13,7 @@ This handbook provides comprehensive documentation [MifosX](https://github.com/o
 - Savings 
 - Loans
 
-### [Dashboard](https://github.com/Darkeye14/android-client/wiki/android-Client-Handbook#dashboard-1)
+### [Dashboard](https://github.com/openMF/android-client/wiki/android-Client-Handbook#dashboard-1)
 ![WhatsApp Image 2024-12-12 at 22 45 03_d133d4d6](https://github.com/user-attachments/assets/9b82807c-712e-48c5-8534-ffc0ab7e731a)
 
 * Search
