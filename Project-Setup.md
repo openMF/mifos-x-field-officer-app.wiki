@@ -3,7 +3,9 @@
 Make sure to install all tools and IDE such as Android Studio & XCode (Refer to [Environment Setup Guide](https://github.com/openMF/android-client/wiki/Set-up-an-environment) for more information.
 
 ## Step 1: Fork the Repository
-![Fork Guide]()
+![Fork Guide](
+![Screenshot 2024-12-26 212018](https://github.com/user-attachments/assets/86d9a8f4-2d25-4ef5-b168-8c6a436fd112)
+)
 - Navigate to the [Android Client GitHub repository](https://github.com/openMF/android-client)
 - Click the "Fork" button in the top right corner
 - This creates a copy of the project under your GitHub account
