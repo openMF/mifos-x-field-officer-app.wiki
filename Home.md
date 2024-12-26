@@ -36,7 +36,7 @@ Mifos has adopted a Code of Conduct that we expect project participants to adher
 
 ### Development Guidelines
 - [Commit Style Guide](https://github.com/openMF/mifos-mobile/wiki/Commit-style-guide)
-- [Squashing Commits](https://github.com/openMF/mifos-mobile/wiki/Squashing-Your-Commits)
+- [Squashing Commits](https://github.com/openMF/android-client/wiki/Squashing-Commits)
 
 ### Technical Documentation
 - [Architecture Overview](https://github.com/openMF/mifos-mobile/wiki/Architecture-Overview)
