@@ -83,43 +83,5 @@ project-root/ Mifos Mobile
 │   ├── savings/               # Savings management feature module
 │   ├── search/                # Search functionality feature module
 │   ├── settings/              # Application settings feature module
-│   └── splash/                # Splash screen feature moduleproject-root/ Mifos Mobile
-│
-├── buildLogic/                # Shared build configuration scripts (Gradle)
-│
-├── core/                      # Core business logic module
-│   ├── common/                # Common code shared across the application
-│   ├── data/                  # Data models and data handling logic
-│   ├── database/              # Database-related implementations
-│   ├── datastore/             # Datastore implementations for local storage
-│   ├── designsystem/          # Application-wide design system components
-│   ├── domain/                # Domain-specific logic and use cases
-│   ├── model/                 # Data models and entities
-│   │   ├── core/              # Core data models
-│   │   │   ├── main/          # Main data models
-│   │   │   ├── test/          # Test data models
-│   ├── network/               # Networking and API clients
-│   ├── testing/               # Shared testing utilities and mocks
-│   └── ui/                    # Core UI components and utilities
-│
-├── feature/                   # Feature-specific modules
-│   ├── about/                 # About screen feature module
-│   ├── activate/              # Account activation feature module
-│   ├── auth/                  # Authentication feature module
-│   ├── center/                # Center management feature module
-│   ├── checker-inbox-task/    # Checker inbox task feature module
-│   ├── client/                # Client management feature module
-│   ├── collectionSheet/       # Collection sheet feature module
-│   ├── data-table/            # Data table feature module
-│   ├── document/              # Document management feature module
-│   ├── groups/                # Group management feature module
-│   ├── loan/                  # Loan management feature module
-│   ├── note/                  # Note-taking feature module
-│   ├── offline/               # Offline functionality feature module
-│   ├── path-tracking/         # Path-tracking feature module
-│   ├── report/                # Reporting feature module
-│   ├── savings/               # Savings management feature module
-│   ├── search/                # Search functionality feature module
-│   ├── settings/              # Application settings feature module
 │   └── splash/                # Splash screen feature module
 ```
