@@ -10,7 +10,7 @@ Welcome to the Mifos Android Client Wiki! This document serves as a guide to eff
 
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
 [![GitHub license](https://img.shields.io/badge/License-MPL_2.0-brightgreen.svg)](https://github.com/openMF/android-client/tree/main)
-[![GitHub release](https://img.shields.io/github/release/Naereen/StrapDown.js.svg)](https://github.com/openMF/android-client/releases/)
+[![GitHub release](https://github.com/Naereen/StrapDown.js/releases/tag/1.0.1)](https://github.com/openMF/android-client/releases/)
 [![GitHub issues](https://img.shields.io/github/issues/Naereen/StrapDown.js.svg)](https://github.com/openMF/android-client/issues/)
 
 [![Workflow for master/development branches](https://github.com/openMF/android-client/actions/workflows/master_dev_ci.yml/badge.svg)](https://github.com/openMF/android-client/actions/workflows/master_dev_ci.yml)
