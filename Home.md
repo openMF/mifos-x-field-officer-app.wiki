@@ -44,7 +44,7 @@ Mifos has adopted a Code of Conduct that we expect project participants to adher
 ## Project Modules
 
 ```yaml
-project-root/ Mifos Mobile
+project-root/ Android Client
 │
 ├── buildLogic/                # Shared build configuration scripts (Gradle)
 │
