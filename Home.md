@@ -33,3 +33,11 @@ Mifos has adopted a Code of Conduct that we expect project participants to adher
 1. [Set up an Environment](https://github.com/openMF/android-client/wiki/Set-up-an-environment)
 2. [Project Setup](https://github.com/openMF/android-client/wiki/Project-Setup)
 3. [Committing Your Changes](https://github.com/openMF/android-client/wiki/Committing-Your-Changes)
+
+### Development Guidelines
+- [Commit Style Guide](https://github.com/openMF/mifos-mobile/wiki/Commit-style-guide)
+- [Squashing Commits](https://github.com/openMF/mifos-mobile/wiki/Squashing-Your-Commits)
+
+### Technical Documentation
+- [Architecture Overview](https://github.com/openMF/mifos-mobile/wiki/Architecture-Overview)
+- [Modularization Overview](https://github.com/openMF/mifos-mobile/wiki/Modularization-Overview)
