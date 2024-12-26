@@ -4,6 +4,9 @@
 - Gradle: `8.9` or later
 - Java JDK - `17` or later
 
+> \[!Note]
+> **As we migrate from Jetpack Compose to Compose Multiplatform, the following environmental setup is required.**
+
 
 ## Install the necessary tools
 
