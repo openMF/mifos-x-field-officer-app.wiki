@@ -8,7 +8,7 @@ Welcome to the Mifos Android Client Wiki! This document serves as a guide to eff
 ![Kotlin Multiplatform](https://img.shields.io/badge/Kotlin%20Multiplatform-4c8d3f?style=flat-square&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![Open Source](https://img.shields.io/badge/Open%20Source-Yes-brightgreen)
-![GSoC](https://img.shields.io/badge/GSoC-2024-blue)
+![GSoC](https://img.shields.io/badge/GSoC-2024-yellow)
 
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](http://makeapullrequest.com)
 [![GitHub license](https://img.shields.io/badge/License-MPL_2.0-brightgreen.svg)](https://github.com/openMF/android-client/tree/main)
