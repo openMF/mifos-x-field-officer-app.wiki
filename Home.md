@@ -30,3 +30,6 @@ Mifos has adopted a Code of Conduct that we expect project participants to adher
 ## Quick Navigation
 
 ### Getting Started
+1. [Set up an Environment](https://github.com/openMF/android-client/wiki/Set-up-an-environment)
+2. [Project Setup](https://github.com/openMF/mifos-mobile/wiki/Project-Setup)
+3. [Committing Your Changes](https://github.com/openMF/mifos-mobile/wiki/Committing-Your-Changes)
