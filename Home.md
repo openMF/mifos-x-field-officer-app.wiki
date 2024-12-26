@@ -18,3 +18,11 @@ Welcome to the Mifos Android Client Wiki! This document serves as a guide to eff
 [![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=flat-square&logo=jira&logoColor=white)](https://mifosforge.jira.com/jira/software/c/projects/MM/issues/?filter=allissues&jql=project%20%3D%20%22MM%22%20ORDER%20BY%20created%20DESC)
 
 </div>
+
+## Code of Conduct
+
+Mifos has adopted a Code of Conduct that we expect project participants to adhere to. Please read [the full text](https://github.com/openMF/mifos-mobile/blob/development/CODE_OF_CONDUCT.md) so that you can understand what actions will and will not be tolerated.
+
+> \[!Note]
+> **We're moving to Jira for issue tracking. Please use [Jira](https://mifosforge.jira.com/jira/software/c/projects/MIFOSAC/issues?jql=project%20%3D%20%22MIFOSAC%22%20ORDER%20BY%20created%20DESC) for issue tracking.**
+> **And Join our [slack](https://join.slack.com/t/mifos/shared_invite/zt-2wvi9t82t-DuSBdqdQVOY9fsqsLjkKPA) channel `android-client` to discuss all things about Android Client development. and do not cross post your messages in multiple channels. ask your question in the appropriate channel.**
