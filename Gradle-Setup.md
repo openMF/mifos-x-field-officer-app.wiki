@@ -1,1 +1,0 @@
-Download and Install Gradle from [Here](http://www.gradle.org/downloads)
