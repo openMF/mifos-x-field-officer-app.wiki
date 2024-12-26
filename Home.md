@@ -40,7 +40,6 @@ Mifos has adopted a Code of Conduct that we expect project participants to adher
 
 ### Technical Documentation
 - [Architecture Overview](https://github.com/openMF/android-client/wiki/Architecture-Guidelines)
-- [Modularization Overview](https://github.com/openMF/mifos-mobile/wiki/Modularization-Overview)
 
 ## Project Modules
 
