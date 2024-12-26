@@ -21,7 +21,7 @@ Welcome to the Mifos Android Client Wiki! This document serves as a guide to eff
 
 ## Code of Conduct
 
-Mifos has adopted a Code of Conduct that we expect project participants to adhere to. Please read [the full text](https://github.com/openMF/mifos-mobile/blob/development/CODE_OF_CONDUCT.md) so that you can understand what actions will and will not be tolerated.
+Mifos has adopted a Code of Conduct that we expect project participants to adhere to. Please read [the full text](https://github.com/openMF/android-client/wiki/Code-of-Conduct) so that you can understand what actions will and will not be tolerated.
 
 > \[!Note]
 > **We're moving to Jira for issue tracking. Please use [Jira](https://mifosforge.jira.com/jira/software/c/projects/MIFOSAC/issues?jql=project%20%3D%20%22MIFOSAC%22%20ORDER%20BY%20created%20DESC) for issue tracking.**
