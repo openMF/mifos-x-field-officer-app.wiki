@@ -58,7 +58,7 @@ project-root/ Android Client
 │   ├── model/                 # Data models and entities
 │   │   ├── core/              # Core data models
 │   │   │   ├── main/          # Main data models
-│   │   │   ├── test/          # Test data models
+│   │   └── └── test/          # Test data models
 │   ├── network/               # Networking and API clients
 │   ├── testing/               # Shared testing utilities and mocks
 │   └── ui/                    # Core UI components and utilities
