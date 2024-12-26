@@ -83,5 +83,5 @@ project-root/ Mifos Mobile
 │   ├── savings/               # Savings management feature module
 │   ├── search/                # Search functionality feature module
 │   ├── settings/              # Application settings feature module
-│   └── splash/                # Splash screen feature module
+└── └── splash/                # Splash screen feature module
 ```
