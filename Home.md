@@ -26,3 +26,7 @@ Mifos has adopted a Code of Conduct that we expect project participants to adher
 > \[!Note]
 > **We're moving to Jira for issue tracking. Please use [Jira](https://mifosforge.jira.com/jira/software/c/projects/MIFOSAC/issues?jql=project%20%3D%20%22MIFOSAC%22%20ORDER%20BY%20created%20DESC) for issue tracking.**
 > **And Join our [slack](https://join.slack.com/t/mifos/shared_invite/zt-2wvi9t82t-DuSBdqdQVOY9fsqsLjkKPA) channel `android-client` to discuss all things about Android Client development. and do not cross post your messages in multiple channels. ask your question in the appropriate channel.**
+
+## Quick Navigation
+
+### Getting Started
