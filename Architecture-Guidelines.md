@@ -88,7 +88,7 @@ In the Model-View-ViewModel (MVVM) architecture, the ViewModel serves as a bridg
 
 ##Key Responsibilities of ViewModels:
 
-State Management: ViewModels hold and manage UI-related data, ensuring that the UI reflects the current state of the application. They expose this data to the UI layer, often through observable data holders like StateFlow or LiveData, enabling the UI to react to data changes.
+State Management: ViewModels hold and manage UI-related data, ensuring that the UI reflects the current state of the application. They expose this data to the UI layer, often through observable data holders like (`StateFlow`) or (`LiveData`), enabling the UI to react to data changes.
 
 Business Logic Handling: While the domain layer contains the core business logic, ViewModels can handle UI-specific logic, such as form validation or user input processing, to prepare data for display.
 
@@ -96,4 +96,4 @@ Event Handling: ViewModels process user interactions by invoking appropriate use
 
 Integration with Jetpack Compose:
 
-In Jetpack Compose, ViewModels play a crucial role in managing and providing state to composable functions. By collecting data from StateFlow or LiveData within composables, the UI can automatically recompose in response to state changes, maintaining synchronization between the UI and underlying data.
+In Jetpack Compose, ViewModels play a crucial role in managing and providing state to composable functions. By collecting data from (`StateFlow`) or (`LiveData`) within composables, the UI can automatically recompose in response to state changes, maintaining synchronization between the UI and underlying data.
