@@ -86,7 +86,7 @@ Each screen in the app is associated with at least the following three classes/f
 ### ViewModels / MVVM
 In the Model-View-ViewModel (MVVM) architecture, the ViewModel serves as a bridge between the UI components and the data layer, managing UI-related data in a lifecycle-conscious manner. This separation ensures that the UI remains responsive and resilient to configuration changes such as screen rotations.
 
-Key Responsibilities of ViewModels:
+##Key Responsibilities of ViewModels:
 
 State Management: ViewModels hold and manage UI-related data, ensuring that the UI reflects the current state of the application. They expose this data to the UI layer, often through observable data holders like StateFlow or LiveData, enabling the UI to react to data changes.
 
