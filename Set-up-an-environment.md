@@ -1,7 +1,7 @@
 # Project Requirement
 
-- AGP: `8.7.2` or later
-- Gradle: `8.9` or later
+- AGP: `8.5.0` or later
+- Gradle: `8.7` or later
 - Java JDK - `17` or later
 
 > \[!Note]
