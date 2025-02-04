@@ -52,7 +52,7 @@ All pull requests will be checked by the continuous integration system, GitHub a
 
 ### Branch Organization
 
-The Android Client project uses the `master` branch as its primary branch. All new features, bug fixes, and updates are introduced through pull requests targeting this branch
+The Android Client project uses the `development` branch as its primary branch. All new features, bug fixes, and updates are introduced through pull requests targeting this branch
 
 ## Issues
 
