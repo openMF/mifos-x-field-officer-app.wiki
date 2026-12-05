@@ -42,6 +42,7 @@ Mifos has adopted a Code of Conduct that we expect project participants to adher
 
 ### Technical Documentation
 - [Architecture Overview](https://github.com/openMF/android-client/wiki/Architecture-Guidelines)
+- [Role-based Access and All Features](https://github.com/openMF/mifos-x-field-officer-app/wiki/Role-based-Access-and-All-Features)
 
 ## Project Modules
 
